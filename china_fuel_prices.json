@@ -8,8 +8,11 @@
     "0_diesel": 7.74,
     "currency": "CNY",
     "unit": "yuan/liter",
-    "update_date": "2026-11-30",
-    "source_url": "http://m.qiyoujiage.com/beijing.shtml"
+    "update_date": "2026-12-01",
+    "source_url": "http://m.qiyoujiage.com/beijing.shtml",
+    "adjustment": {
+      "next_adjustment_date": "12月10日"
+    }
   },
   "shanghai": {
     "province": "上海",
@@ -20,8 +23,11 @@
     "0_diesel": 7.67,
     "currency": "CNY",
     "unit": "yuan/liter",
-    "update_date": "2026-11-30",
-    "source_url": "http://m.qiyoujiage.com/shanghai.shtml"
+    "update_date": "2026-12-01",
+    "source_url": "http://m.qiyoujiage.com/shanghai.shtml",
+    "adjustment": {
+      "next_adjustment_date": "12月10日"
+    }
   },
   "tianjin": {
     "province": "天津",
@@ -32,8 +38,11 @@
     "0_diesel": 7.69,
     "currency": "CNY",
     "unit": "yuan/liter",
-    "update_date": "2026-11-30",
-    "source_url": "http://m.qiyoujiage.com/tianjin.shtml"
+    "update_date": "2026-12-01",
+    "source_url": "http://m.qiyoujiage.com/tianjin.shtml",
+    "adjustment": {
+      "next_adjustment_date": "12月10日"
+    }
   },
   "chongqing": {
     "province": "重庆",
@@ -44,8 +53,11 @@
     "0_diesel": 7.75,
     "currency": "CNY",
     "unit": "yuan/liter",
-    "update_date": "2026-11-30",
-    "source_url": "http://m.qiyoujiage.com/chongqing.shtml"
+    "update_date": "2026-12-01",
+    "source_url": "http://m.qiyoujiage.com/chongqing.shtml",
+    "adjustment": {
+      "next_adjustment_date": "12月10日"
+    }
   },
   "hebei": {
     "province": "河北",
@@ -56,8 +68,11 @@
     "0_diesel": 7.69,
     "currency": "CNY",
     "unit": "yuan/liter",
-    "update_date": "2026-11-30",
-    "source_url": "http://m.qiyoujiage.com/hebei.shtml"
+    "update_date": "2026-12-01",
+    "source_url": "http://m.qiyoujiage.com/hebei.shtml",
+    "adjustment": {
+      "next_adjustment_date": "12月10日"
+    }
   },
   "shanxi": {
     "province": "山西",
@@ -68,8 +83,11 @@
     "0_diesel": 7.76,
     "currency": "CNY",
     "unit": "yuan/liter",
-    "update_date": "2026-11-30",
-    "source_url": "http://m.qiyoujiage.com/shanxi.shtml"
+    "update_date": "2026-12-01",
+    "source_url": "http://m.qiyoujiage.com/shanxi.shtml",
+    "adjustment": {
+      "next_adjustment_date": "12月10日"
+    }
   },
   "neimenggu": {
     "province": "内蒙古",
@@ -80,8 +98,11 @@
     "0_diesel": 7.54,
     "currency": "CNY",
     "unit": "yuan/liter",
-    "update_date": "2026-11-30",
-    "source_url": "http://m.qiyoujiage.com/neimenggu.shtml"
+    "update_date": "2026-12-01",
+    "source_url": "http://m.qiyoujiage.com/neimenggu.shtml",
+    "adjustment": {
+      "next_adjustment_date": "12月10日"
+    }
   },
   "liaoning": {
     "province": "辽宁",
@@ -92,8 +113,11 @@
     "0_diesel": 7.58,
     "currency": "CNY",
     "unit": "yuan/liter",
-    "update_date": "2026-11-30",
-    "source_url": "http://m.qiyoujiage.com/liaoning.shtml"
+    "update_date": "2026-12-01",
+    "source_url": "http://m.qiyoujiage.com/liaoning.shtml",
+    "adjustment": {
+      "next_adjustment_date": "12月10日"
+    }
   },
   "jilin": {
     "province": "吉林",
@@ -104,8 +128,11 @@
     "0_diesel": 7.6,
     "currency": "CNY",
     "unit": "yuan/liter",
-    "update_date": "2026-11-30",
-    "source_url": "http://m.qiyoujiage.com/jilin.shtml"
+    "update_date": "2026-12-01",
+    "source_url": "http://m.qiyoujiage.com/jilin.shtml",
+    "adjustment": {
+      "next_adjustment_date": "12月10日"
+    }
   },
   "heilongjiang": {
     "province": "黑龙江",
@@ -116,8 +143,11 @@
     "0_diesel": 7.53,
     "currency": "CNY",
     "unit": "yuan/liter",
-    "update_date": "2026-11-30",
-    "source_url": "http://m.qiyoujiage.com/heilongjiang.shtml"
+    "update_date": "2026-12-01",
+    "source_url": "http://m.qiyoujiage.com/heilongjiang.shtml",
+    "adjustment": {
+      "next_adjustment_date": "12月10日"
+    }
   },
   "jiangsu": {
     "province": "江苏",
@@ -128,8 +158,11 @@
     "0_diesel": 7.65,
     "currency": "CNY",
     "unit": "yuan/liter",
-    "update_date": "2026-11-30",
-    "source_url": "http://m.qiyoujiage.com/jiangsu.shtml"
+    "update_date": "2026-12-01",
+    "source_url": "http://m.qiyoujiage.com/jiangsu.shtml",
+    "adjustment": {
+      "next_adjustment_date": "12月10日"
+    }
   },
   "zhejiang": {
     "province": "浙江",
@@ -140,8 +173,11 @@
     "0_diesel": 7.67,
     "currency": "CNY",
     "unit": "yuan/liter",
-    "update_date": "2026-11-30",
-    "source_url": "http://m.qiyoujiage.com/zhejiang.shtml"
+    "update_date": "2026-12-01",
+    "source_url": "http://m.qiyoujiage.com/zhejiang.shtml",
+    "adjustment": {
+      "next_adjustment_date": "12月10日"
+    }
   },
   "anhui": {
     "province": "安徽",
@@ -152,8 +188,11 @@
     "0_diesel": 7.73,
     "currency": "CNY",
     "unit": "yuan/liter",
-    "update_date": "2026-11-30",
-    "source_url": "http://m.qiyoujiage.com/anhui.shtml"
+    "update_date": "2026-12-01",
+    "source_url": "http://m.qiyoujiage.com/anhui.shtml",
+    "adjustment": {
+      "next_adjustment_date": "12月10日"
+    }
   },
   "fujian": {
     "province": "福建",
@@ -164,8 +203,11 @@
     "0_diesel": 7.68,
     "currency": "CNY",
     "unit": "yuan/liter",
-    "update_date": "2026-11-30",
-    "source_url": "http://m.qiyoujiage.com/fujian.shtml"
+    "update_date": "2026-12-01",
+    "source_url": "http://m.qiyoujiage.com/fujian.shtml",
+    "adjustment": {
+      "next_adjustment_date": "12月10日"
+    }
   },
   "jiangxi": {
     "province": "江西",
@@ -176,8 +218,11 @@
     "0_diesel": 7.74,
     "currency": "CNY",
     "unit": "yuan/liter",
-    "update_date": "2026-11-30",
-    "source_url": "http://m.qiyoujiage.com/jiangxi.shtml"
+    "update_date": "2026-12-01",
+    "source_url": "http://m.qiyoujiage.com/jiangxi.shtml",
+    "adjustment": {
+      "next_adjustment_date": "12月10日"
+    }
   },
   "shandong": {
     "province": "山东",
@@ -188,8 +233,11 @@
     "0_diesel": 7.6,
     "currency": "CNY",
     "unit": "yuan/liter",
-    "update_date": "2026-11-30",
-    "source_url": "http://m.qiyoujiage.com/shandong.shtml"
+    "update_date": "2026-12-01",
+    "source_url": "http://m.qiyoujiage.com/shandong.shtml",
+    "adjustment": {
+      "next_adjustment_date": "12月10日"
+    }
   },
   "henan": {
     "province": "河南",
@@ -200,8 +248,11 @@
     "0_diesel": 7.67,
     "currency": "CNY",
     "unit": "yuan/liter",
-    "update_date": "2026-11-30",
-    "source_url": "http://m.qiyoujiage.com/henan.shtml"
+    "update_date": "2026-12-01",
+    "source_url": "http://m.qiyoujiage.com/henan.shtml",
+    "adjustment": {
+      "next_adjustment_date": "12月10日"
+    }
   },
   "hubei": {
     "province": "湖北",
@@ -212,8 +263,11 @@
     "0_diesel": 7.68,
     "currency": "CNY",
     "unit": "yuan/liter",
-    "update_date": "2026-11-30",
-    "source_url": "http://m.qiyoujiage.com/hubei.shtml"
+    "update_date": "2026-12-01",
+    "source_url": "http://m.qiyoujiage.com/hubei.shtml",
+    "adjustment": {
+      "next_adjustment_date": "12月10日"
+    }
   },
   "hunan": {
     "province": "湖南",
@@ -224,8 +278,11 @@
     "0_diesel": 7.76,
     "currency": "CNY",
     "unit": "yuan/liter",
-    "update_date": "2026-11-30",
-    "source_url": "http://m.qiyoujiage.com/hunan.shtml"
+    "update_date": "2026-12-01",
+    "source_url": "http://m.qiyoujiage.com/hunan.shtml",
+    "adjustment": {
+      "next_adjustment_date": "12月10日"
+    }
   },
   "guangdong": {
     "province": "广东",
@@ -236,8 +293,11 @@
     "0_diesel": 7.69,
     "currency": "CNY",
     "unit": "yuan/liter",
-    "update_date": "2026-11-30",
-    "source_url": "http://m.qiyoujiage.com/guangdong.shtml"
+    "update_date": "2026-12-01",
+    "source_url": "http://m.qiyoujiage.com/guangdong.shtml",
+    "adjustment": {
+      "next_adjustment_date": "12月10日"
+    }
   },
   "guangxi": {
     "province": "广西",
@@ -248,8 +308,11 @@
     "0_diesel": 7.74,
     "currency": "CNY",
     "unit": "yuan/liter",
-    "update_date": "2026-11-30",
-    "source_url": "http://m.qiyoujiage.com/guangxi.shtml"
+    "update_date": "2026-12-01",
+    "source_url": "http://m.qiyoujiage.com/guangxi.shtml",
+    "adjustment": {
+      "next_adjustment_date": "12月10日"
+    }
   },
   "hainan": {
     "province": "海南",
@@ -260,8 +323,11 @@
     "0_diesel": 7.77,
     "currency": "CNY",
     "unit": "yuan/liter",
-    "update_date": "2026-11-30",
-    "source_url": "http://m.qiyoujiage.com/hainan.shtml"
+    "update_date": "2026-12-01",
+    "source_url": "http://m.qiyoujiage.com/hainan.shtml",
+    "adjustment": {
+      "next_adjustment_date": "12月10日"
+    }
   },
   "sichuan": {
     "province": "四川",
@@ -272,8 +338,11 @@
     "0_diesel": 7.73,
     "currency": "CNY",
     "unit": "yuan/liter",
-    "update_date": "2026-11-30",
-    "source_url": "http://m.qiyoujiage.com/sichuan.shtml"
+    "update_date": "2026-12-01",
+    "source_url": "http://m.qiyoujiage.com/sichuan.shtml",
+    "adjustment": {
+      "next_adjustment_date": "12月10日"
+    }
   },
   "guizhou": {
     "province": "贵州",
@@ -284,8 +353,11 @@
     "0_diesel": 7.79,
     "currency": "CNY",
     "unit": "yuan/liter",
-    "update_date": "2026-11-30",
-    "source_url": "http://m.qiyoujiage.com/guizhou.shtml"
+    "update_date": "2026-12-01",
+    "source_url": "http://m.qiyoujiage.com/guizhou.shtml",
+    "adjustment": {
+      "next_adjustment_date": "12月10日"
+    }
   },
   "yunnan": {
     "province": "云南",
@@ -296,8 +368,11 @@
     "0_diesel": 7.76,
     "currency": "CNY",
     "unit": "yuan/liter",
-    "update_date": "2026-11-30",
-    "source_url": "http://m.qiyoujiage.com/yunnan.shtml"
+    "update_date": "2026-12-01",
+    "source_url": "http://m.qiyoujiage.com/yunnan.shtml",
+    "adjustment": {
+      "next_adjustment_date": "12月10日"
+    }
   },
   "xizang": {
     "province": "西藏",
@@ -308,8 +383,11 @@
     "0_diesel": 8.22,
     "currency": "CNY",
     "unit": "yuan/liter",
-    "update_date": "2026-11-30",
-    "source_url": "http://m.qiyoujiage.com/xizang.shtml"
+    "update_date": "2026-12-01",
+    "source_url": "http://m.qiyoujiage.com/xizang.shtml",
+    "adjustment": {
+      "next_adjustment_date": "12月10日"
+    }
   },
   "shanxi-3": {
     "province": "陕西",
@@ -320,8 +398,11 @@
     "0_diesel": 7.58,
     "currency": "CNY",
     "unit": "yuan/liter",
-    "update_date": "2026-11-30",
-    "source_url": "http://m.qiyoujiage.com/shanxi-3.shtml"
+    "update_date": "2026-12-01",
+    "source_url": "http://m.qiyoujiage.com/shanxi-3.shtml",
+    "adjustment": {
+      "next_adjustment_date": "12月10日"
+    }
   },
   "gansu": {
     "province": "甘肃",
@@ -332,8 +413,11 @@
     "0_diesel": 7.59,
     "currency": "CNY",
     "unit": "yuan/liter",
-    "update_date": "2026-11-30",
-    "source_url": "http://m.qiyoujiage.com/gansu.shtml"
+    "update_date": "2026-12-01",
+    "source_url": "http://m.qiyoujiage.com/gansu.shtml",
+    "adjustment": {
+      "next_adjustment_date": "12月10日"
+    }
   },
   "qinghai": {
     "province": "青海",
@@ -344,8 +428,11 @@
     "0_diesel": 7.61,
     "currency": "CNY",
     "unit": "yuan/liter",
-    "update_date": "2026-11-30",
-    "source_url": "http://m.qiyoujiage.com/qinghai.shtml"
+    "update_date": "2026-12-01",
+    "source_url": "http://m.qiyoujiage.com/qinghai.shtml",
+    "adjustment": {
+      "next_adjustment_date": "12月10日"
+    }
   },
   "ningxia": {
     "province": "宁夏",
@@ -356,8 +443,11 @@
     "0_diesel": 7.57,
     "currency": "CNY",
     "unit": "yuan/liter",
-    "update_date": "2026-11-30",
-    "source_url": "http://m.qiyoujiage.com/ningxia.shtml"
+    "update_date": "2026-12-01",
+    "source_url": "http://m.qiyoujiage.com/ningxia.shtml",
+    "adjustment": {
+      "next_adjustment_date": "12月10日"
+    }
   },
   "xinjiang": {
     "province": "新疆",
@@ -368,7 +458,10 @@
     "0_diesel": 7.46,
     "currency": "CNY",
     "unit": "yuan/liter",
-    "update_date": "2026-11-30",
-    "source_url": "http://m.qiyoujiage.com/xinjiang.shtml"
+    "update_date": "2026-12-01",
+    "source_url": "http://m.qiyoujiage.com/xinjiang.shtml",
+    "adjustment": {
+      "next_adjustment_date": "12月10日"
+    }
   }
 }
