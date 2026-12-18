@@ -1,3 +1,3 @@
-# Fuel Price Changes - 2026-12-17
+# Fuel Price Changes - 2026-12-18
 
 No price changes detected.
