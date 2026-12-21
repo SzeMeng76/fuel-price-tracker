@@ -1,4 +1,3 @@
-# Fuel Price Changes - 2026-12-20
+# Fuel Price Changes - 2026-12-21
 
-## China Price Changes
-
+No price changes detected.
