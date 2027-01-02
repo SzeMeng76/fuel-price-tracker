@@ -1,4 +1,3 @@
-# Fuel Price Changes - 2027-01-01
+# Fuel Price Changes - 2027-01-02
 
-## China Price Changes
-
+No price changes detected.
